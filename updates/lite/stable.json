@@ -5,11 +5,11 @@
   "available": true,
   "channel": "stable",
   "release": {
-    "versionCode": 91,
-    "versionName": "0.91",
-    "url": "https://github.com/go1sk1/CarrotCast/releases/download/lite-v0.91/CarrotCast-Lite-0.91.apk",
-    "bytes": 20514165,
-    "sha256": "b4c29120c163b096643763a9be33c8089a37e813fff752cb443a3a687214936b",
-    "notes": "CarrotCast Lite 0.91 · 화면 맞춤 권한 연결 바로가기\n\n메인 화면의 ‘분할 내비 표시 크기’ 바로 위에 ‘화면 맞춤 권한 연결’ 버튼을 추가했습니다. 기존 연결 설정 → 화면·오디오 권한 연결과 동일한 준비 화면으로 이동합니다. 버튼을 누르는 것만으로 권한이 부여되지는 않으며, 해당 화면의 연결 절차를 완료해야 합니다.\n\n검증: 버튼 순서와 연결 대상 코드 확인, release 빌드, 단위 검사 70개 통과, lint 오류 0건. 이번 버튼 추가에 대한 별도 실기기 UI 검사는 수행하지 않았습니다.\n"
+    "versionCode": 92,
+    "versionName": "0.92",
+    "url": "https://github.com/go1sk1/CarrotCast/releases/download/lite-v0.92/CarrotCast-Lite-0.92.apk",
+    "bytes": 20530549,
+    "sha256": "604b796faf35d4bee0aa3df7f858be590dd869884a321050dbd2ec7a43567e3f",
+    "notes": "CarrotCast Lite 0.92 · 페어링 완료 상태 표시\n\n저장된 페어링이 있으면 ‘페어링 준비’를 ‘페어링 완료’로 표시합니다. 보조서비스 연결 여부는 별도로 표시하며, 연결이 끊긴 상태를 완료로 오해하지 않도록 ‘재연결 대기’를 안내합니다. 다시 페어링은 별도 버튼으로 제공합니다.\n\n페어링 정보는 저장되며 미러링 시작 시 조건에 따라 자동 재연결을 시도합니다. 재부팅 후에는 무선 디버깅이 켜져 있어야 합니다. 앱 데이터나 시스템 페어링 정보가 삭제되면 다시 페어링해야 합니다. 자동 재연결 동작 자체는 기존과 같습니다.\n\n검증: 상태 분기와 버튼 연결 코드 검토, release 빌드, 단위 검사 70개 통과, lint 오류 0건. 이번 상태 표시 변경의 별도 실기기 UI 검사는 수행하지 않았습니다.\n"
   }
 }
