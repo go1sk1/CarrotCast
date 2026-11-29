@@ -5,11 +5,11 @@
   "available": true,
   "channel": "stable",
   "release": {
-    "versionCode": 94,
-    "versionName": "0.94",
-    "url": "https://github.com/go1sk1/CarrotCast/releases/download/lite-v0.94/CarrotCast-Lite-0.94.apk",
+    "versionCode": 95,
+    "versionName": "0.95",
+    "url": "https://github.com/go1sk1/CarrotCast/releases/download/lite-v0.95/CarrotCast-Lite-0.95.apk",
     "bytes": 20546933,
-    "sha256": "54b71e91e3d0270e18d0b2e61da0d975d0823364892ca5a9f1004dde1701560d",
-    "notes": "CarrotCast Lite 0.94 · 무선 동글 협상 및 진단 개선\n\n듀얼밴드 협상 값 3과 토큰 없는 별도 Wi-Fi 설정(type=11)을 처리합니다. 추가 토큰 또는 다른 설정 형식이 필요한 경우 기존 Wi-Fi 정보 요청으로 한 번 재협상합니다. 토큰 기반 전용 연결 방식 전체를 지원한다는 의미는 아니며, 동글이 기존 경로를 지원하지 않으면 진단로그로 확인해야 합니다.\n\nBluetooth 연결·WPP 메시지 순서·Wi-Fi 요청·TCP·외부 TLS 단계별 실패 원인과 경과 시간을 기록합니다. 메시지 본문·Wi-Fi 이름·비밀번호·토큰은 새 진단에 기록하지 않습니다.\n\n단위 검사 83개와 Android 무선 프로토콜 모의 수신기 검증을 수행했습니다. RTL8812BU 제보 동글은 실물 연결 전이므로 제품별 연결 성공을 보장하지 않습니다. 실패 직후 진단로그 접수번호를 공유해 주세요.\n"
+    "sha256": "70931bb9965d46a314dcc347529c46057cfcd959455fce70640f99f14d2975cc",
+    "notes": "CarrotCast Lite 0.95 · Wi-Fi 연결 직후 EPERM 처리 개선\n\n차량 Wi-Fi의 onAvailable 직후 통신을 시작하던 경로를 수정했습니다. Wi-Fi 속성·IP 주소·차단 해제 콜백이 모두 확인된 뒤 새 소켓을 생성하고 해당 차량 네트워크에 명시적으로 지정합니다. 네트워크 지정 단계에서 EPERM이 발생하면 새 소켓으로 최대 3회 재시도하며 실패한 소켓은 닫습니다. 다른 네트워크로 자동 우회하지 않습니다.\n\n네트워크 콜백 순서·차단 상태·제한/검증 상태·권한·기본 경로 VPN 여부·데이터 절약 상태·소켓 생성/네트워크 지정/TCP 연결 단계·errno를 진단에 추가했습니다. Wi-Fi 비밀번호나 VPN 서비스 이름은 기록하지 않습니다.\n\n단위 검사 91개와 Android 네트워크 지정·EPERM 재시도 모의 시험, 기존 무선 협상 및 TLS 회귀 검증을 수행했습니다. 제보된 S25 Ultra Android17 실기기의 EPERM 원인은 추가 로그로 확인이 필요하며, 지속적인 OS 정책 거부까지 해제하는 업데이트는 아닙니다.\n"
   }
 }
