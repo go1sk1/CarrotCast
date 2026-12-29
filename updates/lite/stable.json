@@ -5,11 +5,11 @@
   "available": true,
   "channel": "stable",
   "release": {
-    "versionCode": 98,
-    "versionName": "0.98",
-    "url": "https://github.com/go1sk1/CarrotCast/releases/download/lite-v0.98/CarrotCast-Lite-0.98.apk",
+    "versionCode": 99,
+    "versionName": "0.99",
+    "url": "https://github.com/go1sk1/CarrotCast/releases/download/lite-v0.99/CarrotCast-Lite-0.99.apk",
     "bytes": 20563317,
-    "sha256": "dcc558f213d35cb22f3ca0b05ad774636a33395ad823a65f51c9e78f121b1863",
-    "notes": "CarrotCast Lite 0.98 · 보조서비스 없이 무선 모니터 연결 계속\n\n0.80 공개 APK와 0.81 대응 소스, 최근 진단을 비교했습니다. 0.81부터 추가된 로컬 보조서비스 재연결이 실패하면 모니터 무선 협상을 시작하기 전에 전체 연결이 종료되는 경로를 수정했습니다.\n\n보조서비스가 없고 전용 오디오 정책을 열기 전이라면, 이번 세션에 한해 기본 Wi-Fi 재생음 캡처로 연결을 이어갑니다. 저장된 페어링·전용 오디오 설정은 유지하며 정상 보조서비스는 기존 전용 Wi-Fi 오디오를 사용합니다. Bluetooth 미디어/USB 출력으로 변경하지 않습니다. 이미 열린 전용 오디오 경로의 장애나 종료 요청은 기존대로 중단합니다.\n\n기본 캡처에서는 앱이 허용한 재생음만 전송되므로 일부 내비 안내·보호된 콘텐츠는 들리지 않을 수 있습니다. 화면 맞춤 보조기능도 권한 연결 복구 전에는 제한됩니다. 연결 설정에서 자동 연결 준비를 완료하면 다음 세션에 전용 기능을 다시 사용할 수 있습니다.\n\n진단에는 보조서비스 실패, 기본 캡처 전환 여부, 모니터 협상 시작 단계를 남깁니다. 0.97의 사전 중단 재현과 수정본의 실제 화면 공유·재생음 캡처·종료, 정상 보조서비스 전용 오디오, 무선 프로토콜·소켓·TLS 회귀를 검증했습니다. 해당 카플레이 모니터 실물의 성공 여부는 재시험이 필요합니다.\n"
+    "sha256": "a7c0af4b3068930a73fb52592a1447e7452d8f56698754cfbb03c05e3de25ccc",
+    "notes": "CarrotCast Lite 0.99 · Android 13 앱 업데이트 및 뷰어 설치\n\nPixel 4 등 일부 Android 13 기기에서 정상 APK를 다운로드해도 ‘APK 서명 확인 실패’로 중단되던 문제를 수정했습니다. CarrotCast Lite 업데이트와 당근파일럿뷰어 Lite 설치·업데이트에 적용됩니다. 파일 크기, SHA-256, 패키지명, 버전, 현재 서명자 검증은 그대로 유지합니다.\n\n기존 버전에서 이 오류가 발생했다면 이번 한 번은 미러링을 종료하고 브라우저에서 아래 APK를 직접 열어 ‘업데이트’를 선택하세요. 기존 앱을 삭제하거나 데이터를 지울 필요가 없습니다.\nhttps://github.com/go1sk1/CarrotCast/releases/download/lite-v0.99/CarrotCast-Lite-0.99.apk\n\n0.99 설치 후 ‘앱 업데이트 → 포함된 앱 → 당근파일럿뷰어 Lite · 설치 / 업데이트’에서 뷰어를 설치할 수 있습니다. Android가 설치 권한이나 설치 확인을 요청하면 화면 안내에 따라 승인하세요."
   }
 }
