@@ -5,11 +5,11 @@
   "available": true,
   "channel": "stable",
   "release": {
-    "versionCode": 99,
-    "versionName": "0.99",
-    "url": "https://github.com/go1sk1/CarrotCast/releases/download/lite-v0.99/CarrotCast-Lite-0.99.apk",
+    "versionCode": 100,
+    "versionName": "0.100",
+    "url": "https://github.com/go1sk1/CarrotCast/releases/download/lite-v0.100/CarrotCast-Lite-0.100.apk",
     "bytes": 20563317,
-    "sha256": "a7c0af4b3068930a73fb52592a1447e7452d8f56698754cfbb03c05e3de25ccc",
-    "notes": "CarrotCast Lite 0.99 · Android 13 앱 업데이트 및 뷰어 설치\n\nPixel 4 등 일부 Android 13 기기에서 정상 APK를 다운로드해도 ‘APK 서명 확인 실패’로 중단되던 문제를 수정했습니다. CarrotCast Lite 업데이트와 당근파일럿뷰어 Lite 설치·업데이트에 적용됩니다. 파일 크기, SHA-256, 패키지명, 버전, 현재 서명자 검증은 그대로 유지합니다.\n\n기존 버전에서 이 오류가 발생했다면 이번 한 번은 미러링을 종료하고 브라우저에서 아래 APK를 직접 열어 ‘업데이트’를 선택하세요. 기존 앱을 삭제하거나 데이터를 지울 필요가 없습니다.\nhttps://github.com/go1sk1/CarrotCast/releases/download/lite-v0.99/CarrotCast-Lite-0.99.apk\n\n0.99 설치 후 ‘앱 업데이트 → 포함된 앱 → 당근파일럿뷰어 Lite · 설치 / 업데이트’에서 뷰어를 설치할 수 있습니다. Android가 설치 권한이나 설치 확인을 요청하면 화면 안내에 따라 승인하세요."
+    "sha256": "dd08a713f1d1057c645ad27487590ab41ed99ecf07e7cddcbc0205b231a406d5",
+    "notes": "CarrotCast Lite 0.100 · Android 13 차량 터치 수정\n\nAndroid 13에서 모니터 터치 접근성을 켜도 차량 화면에서 탭과 드래그가 전달되지 않던 문제를 수정했습니다. 화면을 회전하거나 차량 화면 비율에 맞춰 휴대폰 화면 크기가 바뀌면 터치 좌표도 새 크기에 맞춥니다.\n\n미러링을 종료한 뒤 앱 업데이트에서 설치해 주세요. 기존 앱을 삭제하거나 차량을 다시 등록할 필요가 없습니다. 모니터 터치 접근성이 켜져 있는지 확인한 뒤 차량에 다시 연결하세요."
   }
 }
